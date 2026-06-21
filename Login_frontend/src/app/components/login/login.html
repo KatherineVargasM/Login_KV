@@ -1,0 +1,10 @@
+<div class="login-card">
+  <h2>Bienvenido al Sistema KV</h2>
+  <input [(ngModel)]="email" placeholder="Correo electrónico" type="email">
+  <input [(ngModel)]="password" placeholder="Contraseña" type="password">
+  <button (click)="onLogin()">Ingresar</button>
+
+  <div *ngIf="mensaje" [class]="'message ' + (esError ? 'error' : 'success')">
+    {{ mensaje }}
+  </div>
+</div>

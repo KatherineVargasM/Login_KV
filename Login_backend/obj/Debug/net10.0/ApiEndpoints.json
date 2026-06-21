@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "Login_backend.Controllers.UsuariosApiController",
+    "Method": "Login",
+    "RelativePath": "api/UsuariosApi/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Login_backend.Models.Usuario",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
